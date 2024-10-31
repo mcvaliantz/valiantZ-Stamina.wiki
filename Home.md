@@ -6,6 +6,6 @@ Welcome to the valiantZ-Stamina wiki!
 
 ## PlaceholderAPI
 
-`%valiantzstamina_current%` - show current stamina
-`%valiantzstamina_max%` - show max stamina
-`%valiantzstamina_percentage%` - show stamina in percentage
+* `%valiantzstamina_current%` - show current stamina
+* `%valiantzstamina_max%` - show max stamina
+* `%valiantzstamina_percentage%` - show stamina in percentage
